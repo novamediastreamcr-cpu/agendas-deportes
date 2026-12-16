@@ -1052,7 +1052,7 @@
                             "title": "GVVV VS FEYENOORD",
                             "league": "Países Bajos",
                             "code": "NL",
-                            "time": "2026-12-16T23:45:00-06:00",
+                            "time": "2026-12-16T11:45:00-06:00",
                             "timezone": "America/Costa_Rica",
                             "agendaOrder": 5,
                             "image": "",
@@ -1635,5 +1635,5 @@
             ]
         }
     ],
-    "updated": "2026-12-15 21:16:00"
+    "updated": "2026-12-15 21:21:00"
 }
