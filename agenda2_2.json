@@ -1,624 +1,3 @@
-{
-    "sports": [
-        {
-            "id": "football",
-            "name": "Football",
-            "icon": "⚽",
-            "leagues": [
-                {
-                    "name": "Arabia Saudita",
-                    "logo": "",
-                    "image": "",
-                    "background": "",
-                    "events": [
-                        {
-                            "title": "AL HAZEM VS AL QADISIYA",
-                            "league": "Arabia Saudita",
-                            "code": "SA",
-                            "time": "2026-12-15T08:50:00-06:00",
-                            "timezone": "America/Costa_Rica",
-                            "agendaOrder": 1,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "AL HAZEM",
-                            "awayTeam": "AL QADISIYA",
-                            "homeLogo": "",
-                            "awayLogo": "",
-                            "imageMode": "teams",
-                            "duration": 130,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "Fox Deportes",
-                                    "url": "https://tvf90.com/online.php?stream=foxdeportes",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        },
-                        {
-                            "title": "AL AHLI VS AL ETTIFAQ",
-                            "league": "Arabia Saudita",
-                            "code": "SA",
-                            "time": "2026-12-15T11:30:00-06:00",
-                            "timezone": "America/Costa_Rica",
-                            "agendaOrder": 2,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "AL AHLI",
-                            "awayTeam": "AL ETTIFAQ",
-                            "homeLogo": "",
-                            "awayLogo": "",
-                            "imageMode": "teams",
-                            "duration": 130,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "SporTV",
-                                    "url": "https://tvf90.com/online.php?stream=sportv",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "Liga de Campeones 1",
-                                    "url": "https://tvf90.com/online.php?stream=ligadecampeones1",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "Fox Sports 2 USA",
-                                    "url": "https://tvf90.com/online.php?stream=foxsports2_usa",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        }
-                    ],
-                    "flagCode": "",
-                    "flagUrl": ""
-                },
-                {
-                    "name": "España",
-                    "logo": "",
-                    "image": "",
-                    "background": "",
-                    "events": [
-                        {
-                            "title": "ZAMORA VS REAL BETIS",
-                            "league": "España",
-                            "code": "ES",
-                            "time": "2026-12-15T12:00:00-06:00",
-                            "timezone": "America/Costa_Rica",
-                            "agendaOrder": 3,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "ZAMORA",
-                            "awayTeam": "REAL BETIS",
-                            "homeLogo": "",
-                            "awayLogo": "",
-                            "imageMode": "teams",
-                            "duration": 130,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "Disney+ 1",
-                                    "url": "https://tvf90.com/online.php?stream=disney1",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        },
-                        {
-                            "title": "EUROPA VS MALAGA",
-                            "league": "España",
-                            "code": "ES",
-                            "time": "2026-12-15T12:00:00-06:00",
-                            "timezone": "America/Costa_Rica",
-                            "agendaOrder": 4,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "EUROPA",
-                            "awayTeam": "MALAGA",
-                            "homeLogo": "",
-                            "awayLogo": "",
-                            "imageMode": "teams",
-                            "duration": 130,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "Liga de Campeones 2",
-                                    "url": "https://tvf90.com/online.php?stream=ligadecampeones2",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        },
-                        {
-                            "title": "REAL ZARAGOZA VS BARCELONA",
-                            "league": "España",
-                            "code": "ES",
-                            "time": "2026-12-15T14:00:00-06:00",
-                            "timezone": "America/Costa_Rica",
-                            "agendaOrder": 5,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "REAL ZARAGOZA",
-                            "awayTeam": "BARCELONA",
-                            "homeLogo": "",
-                            "awayLogo": "",
-                            "imageMode": "teams",
-                            "duration": 130,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "Deportes TVC",
-                                    "url": "https://streaming.onnethn.com/DEPORTES_TVC/playlist.m3u8",
-                                    "type": "hls",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "La 1 TVE (RTVE)",
-                                    "url": "https://rtvelivestream.rtve.es/rtvesec/la1/la1_main.m3u8",
-                                    "type": "hls",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "La 1 TVE",
-                                    "url": "https://tvf90.com/online.php?stream=la1tve",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "ESPN Deportes",
-                                    "url": "https://tvf90.com/online.php?stream=espndeportes",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        },
-                        {
-                            "title": "CARTAGENA VS SEVILLA",
-                            "league": "España",
-                            "code": "ES",
-                            "time": "2026-12-15T14:00:00-06:00",
-                            "timezone": "America/Costa_Rica",
-                            "agendaOrder": 6,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "CARTAGENA",
-                            "awayTeam": "SEVILLA",
-                            "homeLogo": "",
-                            "awayLogo": "",
-                            "imageMode": "teams",
-                            "duration": 130,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "M+ LaLiga TV",
-                                    "url": "https://tvf90.com/online.php?stream=m_laligatv",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        },
-                        {
-                            "title": "ANTEQUERA VS VILLARREAL",
-                            "league": "España",
-                            "code": "ES",
-                            "time": "2026-12-15T14:00:00-06:00",
-                            "timezone": "America/Costa_Rica",
-                            "agendaOrder": 7,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "ANTEQUERA",
-                            "awayTeam": "VILLARREAL",
-                            "homeLogo": "",
-                            "awayLogo": "",
-                            "imageMode": "teams",
-                            "duration": 130,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "Disney+ 6",
-                                    "url": "https://tvf90.com/online.php?stream=disney6",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        }
-                    ],
-                    "flagCode": "",
-                    "flagUrl": ""
-                },
-                {
-                    "name": "Inglaterra",
-                    "logo": "",
-                    "image": "",
-                    "background": "",
-                    "events": [
-                        {
-                            "title": "MANCHESTER CITY VS BRADFORD CITY",
-                            "league": "Inglaterra",
-                            "code": "GB",
-                            "time": "2026-12-15T14:00:00-06:00",
-                            "timezone": "America/Costa_Rica",
-                            "agendaOrder": 8,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "MANCHESTER CITY",
-                            "awayTeam": "BRADFORD CITY",
-                            "homeLogo": "",
-                            "awayLogo": "",
-                            "imageMode": "teams",
-                            "duration": 130,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "ESPN",
-                                    "url": "https://tvf90.com/online.php?stream=espn",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "ESPN 2 MX",
-                                    "url": "https://tvf90.com/online.php?stream=espn2mx",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        }
-                    ],
-                    "flagCode": "",
-                    "flagUrl": ""
-                },
-                {
-                    "name": "Italia",
-                    "logo": "",
-                    "image": "",
-                    "background": "",
-                    "events": [
-                        {
-                            "title": "BOLOGNA VS PALERMO",
-                            "league": "Italia",
-                            "code": "IT",
-                            "time": "2026-12-15T14:00:00-06:00",
-                            "timezone": "America/Costa_Rica",
-                            "agendaOrder": 9,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "BOLOGNA",
-                            "awayTeam": "PALERMO",
-                            "homeLogo": "",
-                            "awayLogo": "",
-                            "imageMode": "teams",
-                            "duration": 130,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "DSports",
-                                    "url": "https://tvf90.com/online.php?stream=dsports",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "DAZN 1",
-                                    "url": "https://tvf90.com/online.php?stream=dazn1",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                },
-                                {
-                                    "name": "CBS Sports Network",
-                                    "url": "https://tvf90.com/online.php?stream=cbs_sports_network",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        }
-                    ],
-                    "flagCode": "",
-                    "flagUrl": ""
-                },
-                {
-                    "name": "Brasil",
-                    "logo": "",
-                    "image": "",
-                    "background": "",
-                    "events": [
-                        {
-                            "title": "CORINTHIANS U17 VS ATLETICO PARANAENSE U17",
-                            "league": "Brasil",
-                            "code": "BR",
-                            "time": "2026-12-15T17:00:00-06:00",
-                            "timezone": "America/Costa_Rica",
-                            "agendaOrder": 10,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "CORINTHIANS U17",
-                            "awayTeam": "ATLETICO PARANAENSE U17",
-                            "homeLogo": "",
-                            "awayLogo": "",
-                            "imageMode": "teams",
-                            "duration": 130,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "SporTV",
-                                    "url": "https://tvf90.com/online.php?stream=sportv",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        }
-                    ],
-                    "flagCode": "",
-                    "flagUrl": ""
-                },
-                {
-                    "name": "Colombia",
-                    "logo": "",
-                    "image": "",
-                    "background": "",
-                    "events": [
-                        {
-                            "title": "AMERICA CALI VS ONCE CALDAS",
-                            "league": "Colombia",
-                            "code": "CO",
-                            "time": "2026-12-15T18:30:00-06:00",
-                            "timezone": "America/Costa_Rica",
-                            "agendaOrder": 13,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "AMERICA CALI",
-                            "awayTeam": "ONCE CALDAS",
-                            "homeLogo": "",
-                            "awayLogo": "",
-                            "imageMode": "teams",
-                            "duration": 130,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "Win Sports+",
-                                    "url": "https://tvf90.com/online.php?stream=winsportsplus",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        }
-                    ],
-                    "flagCode": "",
-                    "flagUrl": ""
-                }
-            ]
-        },
-        {
-            "id": "hockey",
-            "name": "Hockey",
-            "icon": "🏒",
-            "leagues": [
-                {
-                    "name": "NHL",
-                    "logo": "",
-                    "image": "",
-                    "background": "",
-                    "events": [
-                        {
-                            "title": "NHL: LIGHTNING VS PENGUINS",
-                            "league": "NHL",
-                            "code": "NHL",
-                            "time": "2026-12-15T18:00:00-06:00",
-                            "timezone": "America/Costa_Rica",
-                            "agendaOrder": 11,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "LIGHTNING",
-                            "awayTeam": "PENGUINS",
-                            "homeLogo": "",
-                            "awayLogo": "",
-                            "imageMode": "teams",
-                            "duration": 150,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "Disney+ 7",
-                                    "url": "https://tvf90.com/online.php?stream=disney7",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        },
-                        {
-                            "title": "NHL: RANGERS VS DEVILS",
-                            "league": "NHL",
-                            "code": "NHL",
-                            "time": "2026-12-15T18:00:00-06:00",
-                            "timezone": "America/Costa_Rica",
-                            "agendaOrder": 12,
-                            "image": "",
-                            "logo": "",
-                            "homeTeam": "RANGERS",
-                            "awayTeam": "DEVILS",
-                            "homeLogo": "",
-                            "awayLogo": "",
-                            "imageMode": "teams",
-                            "duration": 150,
-                            "extraTime": 0,
-                            "status": "",
-                            "note": "",
-                            "servers": [
-                                {
-                                    "name": "Disney+ 8",
-                                    "url": "https://tvf90.com/online.php?stream=disney8",
-                                    "type": "iframe",
-                                    "quality": "",
-                                    "active": true,
-                                    "languages": [],
-                                    "customLanguages": "",
-                                    "channelLogo": ""
-                                }
-                            ],
-                            "flagCode": "",
-                            "flagUrl": "",
-                            "homeCountryCode": "",
-                            "awayCountryCode": ""
-                        }
-                    ],
-                    "flagCode": "",
-                    "flagUrl": ""
-                }
-            ]
-        },
         {
             "id": "basketball",
             "name": "Básquetbol",
@@ -728,4 +107,1554 @@
         }
     ],
     "updated": "2026-12-14 22:00:00"
+}
+
+{
+    "sports": [
+        {
+            "id": "football",
+            "name": "Football",
+            "icon": "⚽",
+            "leagues": [
+                {
+                    "name": "Arabia Saudita",
+                    "logo": "",
+                    "image": "",
+                    "background": "",
+                    "events": [
+                        {
+                            "title": "AL FAYHA VS AL NASRR",
+                            "league": "Arabia Saudita",
+                            "code": "SA",
+                            "time": "2026-12-16T10:00:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 1,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "AL FAYHA",
+                            "awayTeam": "AL NASRR",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "Liga de Campeones 1",
+                                    "url": "https://tvf90.com/online.php?stream=ligadecampeones1",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                },
+                                {
+                                    "name": "Fox Sports 2 USA",
+                                    "url": "https://tvf90.com/online.php?stream=foxsports2_usa",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                },
+                                {
+                                    "name": "Fox Deportes",
+                                    "url": "https://tvf90.com/online.php?stream=foxdeportes",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                },
+                                {
+                                    "name": "SporTV 2",
+                                    "url": "https://tvf90.com/online.php?stream=sportv2",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        }
+                    ],
+                    "flagCode": "",
+                    "flagUrl": ""
+                },
+                {
+                    "name": "Internacional",
+                    "logo": "",
+                    "image": "",
+                    "background": "",
+                    "events": [
+                        {
+                            "title": "PSG VS MAMELODI SUNDOWNS",
+                            "league": "Internacional",
+                            "code": "INT",
+                            "time": "2026-12-16T10:00:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 2,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "PSG",
+                            "awayTeam": "MAMELODI SUNDOWNS",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "SporTV",
+                                    "url": "https://tvf90.com/online.php?stream=sportv",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                },
+                                {
+                                    "name": "TUDN MX",
+                                    "url": "https://tvf90.com/online.php?stream=tudn_mx",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
+                            "title": "BAYER MUNICH F VS BARCELONA F",
+                            "league": "Internacional",
+                            "code": "INT",
+                            "time": "2026-12-16T14:00:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 15,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "BAYER MUNICH F",
+                            "awayTeam": "BARCELONA F",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "TVC Deportes",
+                                    "url": "https://tvf90.com/online.php?stream=tvc_deportes",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                },
+                                {
+                                    "name": "CBS Sports Network",
+                                    "url": "https://tvf90.com/online.php?stream=cbs_sports_network",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                },
+                                {
+                                    "name": "ESPN Deportes",
+                                    "url": "https://tvf90.com/online.php?stream=espndeportes",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
+                            "title": "ROMA F VS REAL MADRID F",
+                            "league": "Internacional",
+                            "code": "INT",
+                            "time": "2026-12-16T14:00:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 16,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "ROMA F",
+                            "awayTeam": "REAL MADRID F",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "ESPN 4",
+                                    "url": "https://tvf90.com/online.php?stream=espn4",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                },
+                                {
+                                    "name": "TVC Deportes 2",
+                                    "url": "https://tvf90.com/online.php?stream=tvc_deportes2",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
+                            "title": "PSG F VS JUVENTUS F",
+                            "league": "Internacional",
+                            "code": "INT",
+                            "time": "2026-12-16T14:00:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 17,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "PSG F",
+                            "awayTeam": "JUVENTUS F",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "TVC Deportes",
+                                    "url": "https://tvf90.com/online.php?stream=tvc_deportes",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
+                            "title": "INTER MILAN F VS ARSENAL F",
+                            "league": "Internacional",
+                            "code": "INT",
+                            "time": "2026-12-16T14:00:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 18,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "INTER MILAN F",
+                            "awayTeam": "ARSENAL F",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "Mega Sports",
+                                    "url": "https://tvf90.com/online.php?stream=megasports",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
+                            "title": "MANCHESTER CITY F VS AUSTRIA VIENA F",
+                            "league": "Internacional",
+                            "code": "INT",
+                            "time": "2026-12-16T14:00:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 19,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "MANCHESTER CITY F",
+                            "awayTeam": "AUSTRIA VIENA F",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "Disney+ 14",
+                                    "url": "https://tvf90.com/online.php?stream=disney14",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
+                            "title": "LEUVEN F VS CHELSEA F",
+                            "league": "Internacional",
+                            "code": "INT",
+                            "time": "2026-12-16T14:00:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 20,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "LEUVEN F",
+                            "awayTeam": "CHELSEA F",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "Disney+ 15",
+                                    "url": "https://tvf90.com/online.php?stream=disney15",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
+                            "title": "LYONN F VS HACKEN F",
+                            "league": "Internacional",
+                            "code": "INT",
+                            "time": "2026-12-16T14:00:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 21,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "LYONN F",
+                            "awayTeam": "HACKEN F",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "TVC Deportes 2",
+                                    "url": "https://tvf90.com/online.php?stream=tvc_deportes2",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
+                            "title": "KOGE F VS BENFICA F",
+                            "league": "Internacional",
+                            "code": "INT",
+                            "time": "2026-12-16T14:00:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 22,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "KOGE F",
+                            "awayTeam": "BENFICA F",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "Disney+ 17",
+                                    "url": "https://tvf90.com/online.php?stream=disney17",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
+                            "title": "SERVETTE F VS PARIS FC F",
+                            "league": "Internacional",
+                            "code": "INT",
+                            "time": "2026-12-16T14:00:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 23,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "SERVETTE F",
+                            "awayTeam": "PARIS FC F",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "Disney+ 18",
+                                    "url": "https://tvf90.com/online.php?stream=disney18",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        }
+                    ],
+                    "flagCode": "",
+                    "flagUrl": ""
+                },
+                {
+                    "name": "Países Bajos",
+                    "logo": "",
+                    "image": "",
+                    "background": "",
+                    "events": [
+                        {
+                            "title": "GVVV VS FEYENOORD",
+                            "league": "Países Bajos",
+                            "code": "NL",
+                            "time": "2026-12-16T23:45:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 3,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "GVVV",
+                            "awayTeam": "FEYENOORD",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "DSports 2",
+                                    "url": "https://tvf90.com/online.php?stream=dsports2",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
+                            "title": "PSV VS VITESSE",
+                            "league": "Países Bajos",
+                            "code": "NL",
+                            "time": "2026-12-16T14:00:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 14,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "PSV",
+                            "awayTeam": "VITESSE",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "DSports 2",
+                                    "url": "https://tvf90.com/online.php?stream=dsports2",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        }
+                    ],
+                    "flagCode": "",
+                    "flagUrl": ""
+                },
+                {
+                    "name": "España",
+                    "logo": "",
+                    "image": "",
+                    "background": "",
+                    "events": [
+                        {
+                            "title": "REUS REDDIS VS REAL SOCIEDAD",
+                            "league": "España",
+                            "code": "ES",
+                            "time": "2026-12-16T12:00:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 4,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "REUS REDDIS",
+                            "awayTeam": "REAL SOCIEDAD",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "Disney+ 1",
+                                    "url": "https://tvf90.com/online.php?stream=disney1",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
+                            "title": "GIRONA VS ALAVES",
+                            "league": "España",
+                            "code": "ES",
+                            "time": "2026-12-16T12:00:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 5,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "GIRONA",
+                            "awayTeam": "ALAVES",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "Liga de Campeones 2",
+                                    "url": "https://tvf90.com/online.php?stream=ligadecampeones2",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
+                            "title": "CASTELLON VS ALBACETE",
+                            "league": "España",
+                            "code": "ES",
+                            "time": "2026-12-16T12:00:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 6,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "CASTELLON",
+                            "awayTeam": "ALBACETE",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "Disney+ 3",
+                                    "url": "https://tvf90.com/online.php?stream=disney3",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
+                            "title": "AROSA VS ATLETICO MADRID",
+                            "league": "España",
+                            "code": "ES",
+                            "time": "2026-12-16T14:00:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 8,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "AROSA",
+                            "awayTeam": "ATLETICO MADRID",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "ESPN 2",
+                                    "url": "https://tvf90.com/online.php?stream=espn2",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                },
+                                {
+                                    "name": "Sky Sports LaLiga",
+                                    "url": "https://tvf90.com/online.php?stream=sky_sports_laliga",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                },
+                                {
+                                    "name": "M+ LaLiga TV",
+                                    "url": "https://tvf90.com/online.php?stream=m_laligatv",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
+                            "title": "SANT ANDREU VS VALENCIA",
+                            "league": "España",
+                            "code": "ES",
+                            "time": "2026-12-16T14:00:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 9,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "SANT ANDREU",
+                            "awayTeam": "VALENCIA",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "Disney+ 9",
+                                    "url": "https://tvf90.com/online.php?stream=disney9",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
+                            "title": "MIRANDES VS DEPORTIVO LA CORUÑA",
+                            "league": "España",
+                            "code": "ES",
+                            "time": "2026-12-16T14:00:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 10,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "MIRANDES",
+                            "awayTeam": "DEPORTIVO LA CORUÑA",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "Disney+ 10",
+                                    "url": "https://tvf90.com/online.php?stream=disney10",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
+                            "title": "RAYO MAJADAHONDA VS OSASUNA",
+                            "league": "España",
+                            "code": "ES",
+                            "time": "2026-12-16T14:00:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 11,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "RAYO MAJADAHONDA",
+                            "awayTeam": "OSASUNA",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "Liga de Campeones 3",
+                                    "url": "https://tvf90.com/online.php?stream=ligadecampeones3",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        }
+                    ],
+                    "flagCode": "",
+                    "flagUrl": ""
+                },
+                {
+                    "name": "Inglaterra",
+                    "logo": "",
+                    "image": "",
+                    "background": "",
+                    "events": [
+                        {
+                            "title": "CRYSTAL PALACE VS SUNDERLAND",
+                            "league": "Inglaterra",
+                            "code": "GB",
+                            "time": "2026-12-16T13:30:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 7,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "CRYSTAL PALACE",
+                            "awayTeam": "SUNDERLAND",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "ESPN 5",
+                                    "url": "https://tvf90.com/online.php?stream=espn5",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
+                            "title": "LIVERPOOL VS BOURNEMOUTH",
+                            "league": "Inglaterra",
+                            "code": "GB",
+                            "time": "2026-12-16T14:00:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 12,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "LIVERPOOL",
+                            "awayTeam": "BOURNEMOUTH",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "ESPN",
+                                    "url": "https://tvf90.com/online.php?stream=espn",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                },
+                                {
+                                    "name": "ESPN 2 MX",
+                                    "url": "https://tvf90.com/online.php?stream=espn2mx",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        }
+                    ],
+                    "flagCode": "",
+                    "flagUrl": ""
+                },
+                {
+                    "name": "Italia",
+                    "logo": "",
+                    "image": "",
+                    "background": "",
+                    "events": [
+                        {
+                            "title": "NAPOLI VS FIORENTINA",
+                            "league": "Italia",
+                            "code": "IT",
+                            "time": "2026-12-16T14:00:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 13,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "NAPOLI",
+                            "awayTeam": "FIORENTINA",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "DSports",
+                                    "url": "https://tvf90.com/online.php?stream=dsports",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                },
+                                {
+                                    "name": "DAZN 1",
+                                    "url": "https://tvf90.com/online.php?stream=dazn1",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        }
+                    ],
+                    "flagCode": "",
+                    "flagUrl": ""
+                },
+                {
+                    "name": "Portugal",
+                    "logo": "",
+                    "image": "",
+                    "background": "",
+                    "events": [
+                        {
+                            "title": "SPORTING LISBOA VS ATLETICO CP",
+                            "league": "Portugal",
+                            "code": "PT",
+                            "time": "2026-12-16T14:45:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 24,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "SPORTING LISBOA",
+                            "awayTeam": "ATLETICO CP",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "Fox Sports",
+                                    "url": "https://tvf90.com/online.php?stream=foxsports",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        }
+                    ],
+                    "flagCode": "",
+                    "flagUrl": ""
+                },
+                {
+                    "name": "Colombia",
+                    "logo": "",
+                    "image": "",
+                    "background": "",
+                    "events": [
+                        {
+                            "title": "ATLETICO BUCARAMANGA VS SANTA FE",
+                            "league": "Colombia",
+                            "code": "CO",
+                            "time": "2026-12-16T18:30:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 30,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "ATLETICO BUCARAMANGA",
+                            "awayTeam": "SANTA FE",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 130,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "Win Sports+",
+                                    "url": "https://tvf90.com/online.php?stream=winsportsplus",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        }
+                    ],
+                    "flagCode": "",
+                    "flagUrl": ""
+                }
+            ]
+        },
+        {
+            "id": "basketball",
+            "name": "Básquetbol",
+            "icon": "🏀",
+            "leagues": [
+                {
+                    "name": "NBA",
+                    "logo": "",
+                    "image": "",
+                    "background": "",
+                    "events": [
+                        {
+                            "title": "NBA: WIZARDS VS CELTICS",
+                            "league": "NBA",
+                            "code": "NBA",
+                            "time": "2026-12-16T18:00:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 25,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "WIZARDS",
+                            "awayTeam": "CELTICS",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 150,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "ESPN 2",
+                                    "url": "https://tvf90.com/online.php?stream=espn2",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
+                            "title": "NBA: WARRIORS VS PACERS",
+                            "league": "NBA",
+                            "code": "NBA",
+                            "time": "2026-12-16T18:00:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 26,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "WARRIORS",
+                            "awayTeam": "PACERS",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 150,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "NBA League Pass 2",
+                                    "url": "https://tvf90.com/online.php?stream=nba2",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
+                            "title": "NBA: CAVALIERS VS MAGIC",
+                            "league": "NBA",
+                            "code": "NBA",
+                            "time": "2026-12-16T18:00:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 27,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "CAVALIERS",
+                            "awayTeam": "MAGIC",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 150,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "NBA League Pass 3",
+                                    "url": "https://tvf90.com/online.php?stream=nba3",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
+                            "title": "NBA: SUNS VS PISTONS",
+                            "league": "NBA",
+                            "code": "NBA",
+                            "time": "2026-12-16T18:00:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 28,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "SUNS",
+                            "awayTeam": "PISTONS",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 150,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "NBA League Pass 4",
+                                    "url": "https://tvf90.com/online.php?stream=nba4",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
+                            "title": "NBA: CLIPPERS VS HORNETS",
+                            "league": "NBA",
+                            "code": "NBA",
+                            "time": "2026-12-16T18:00:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 29,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "CLIPPERS",
+                            "awayTeam": "HORNETS",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 150,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "NBA League Pass 5",
+                                    "url": "https://tvf90.com/online.php?stream=nba5",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
+                            "title": "NBA: SPURS VS RAPTORS",
+                            "league": "NBA",
+                            "code": "NBA",
+                            "time": "2026-12-16T18:30:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 31,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "SPURS",
+                            "awayTeam": "RAPTORS",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 150,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "NBA League Pass 6",
+                                    "url": "https://tvf90.com/online.php?stream=nba6",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
+                            "title": "NBA: MAVERICKS VS NETS",
+                            "league": "NBA",
+                            "code": "NBA",
+                            "time": "2026-12-16T18:30:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 32,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "MAVERICKS",
+                            "awayTeam": "NETS",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 150,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "NBA League Pass 7",
+                                    "url": "https://tvf90.com/online.php?stream=nba7",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
+                            "title": "NBA: JAZZ VS BULLS",
+                            "league": "NBA",
+                            "code": "NBA",
+                            "time": "2026-12-16T19:00:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 33,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "JAZZ",
+                            "awayTeam": "BULLS",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 150,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "NBA League Pass 8",
+                                    "url": "https://tvf90.com/online.php?stream=nba8",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
+                            "title": "NBA: KINGS VS THUNDER",
+                            "league": "NBA",
+                            "code": "NBA",
+                            "time": "2026-12-16T19:00:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 34,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "KINGS",
+                            "awayTeam": "THUNDER",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 150,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "NBA League Pass 9",
+                                    "url": "https://tvf90.com/online.php?stream=nba9",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
+                            "title": "NBA: HEAT VS GRIZZLIES",
+                            "league": "NBA",
+                            "code": "NBA",
+                            "time": "2026-12-16T19:00:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 35,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "HEAT",
+                            "awayTeam": "GRIZZLIES",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 150,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "NBA League Pass 10",
+                                    "url": "https://tvf90.com/online.php?stream=nba10",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
+                            "title": "NBA: KNICKS VS PELICANS",
+                            "league": "NBA",
+                            "code": "NBA",
+                            "time": "2026-12-16T19:00:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 36,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "KNICKS",
+                            "awayTeam": "PELICANS",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 150,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "NBA League Pass 11",
+                                    "url": "https://tvf90.com/online.php?stream=nba11",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
+                            "title": "NBA: BUCKS VS ROCKETS",
+                            "league": "NBA",
+                            "code": "NBA",
+                            "time": "2026-12-16T19:30:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 37,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "BUCKS",
+                            "awayTeam": "ROCKETS",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 150,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "NBA League Pass 12",
+                                    "url": "https://tvf90.com/online.php?stream=nba12",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
+                            "title": "NBA: LAKERS VS TIMBERWOLVES",
+                            "league": "NBA",
+                            "code": "NBA",
+                            "time": "2026-12-16T20:30:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 38,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "LAKERS",
+                            "awayTeam": "TIMBERWOLVES",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 150,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "ESPN 2",
+                                    "url": "https://tvf90.com/online.php?stream=espn2",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        }
+                    ],
+                    "flagCode": "",
+                    "flagUrl": ""
+                }
+            ]
+        }
+    ],
+    "updated": "2026-12-15 20:49:00"
 }
