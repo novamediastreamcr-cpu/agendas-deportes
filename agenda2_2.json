@@ -1,4 +1,6 @@
-        {
+{
+    "sports": [
+{
             "id": "basketball",
             "name": "Básquetbol",
             "icon": "🏀",
