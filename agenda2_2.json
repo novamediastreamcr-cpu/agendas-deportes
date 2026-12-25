@@ -97,6 +97,313 @@
                             "flagUrl": "",
                             "homeCountryCode": "",
                             "awayCountryCode": ""
+                        },
+                        {
+                            "title": "NFL: PACKERS VS BEARS",
+                            "league": "NFL",
+                            "code": "NFL",
+                            "time": "2026-12-25T12:00:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 4,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "PACKERS",
+                            "awayTeam": "BEARS",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 180,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "Evento 1",
+                                    "url": "https://tvf90.com/online.php?stream=evento1",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
+                            "title": "NFL: BILLS VS BRONCOS",
+                            "league": "NFL",
+                            "code": "NFL",
+                            "time": "2026-12-25T15:30:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 6,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "BILLS",
+                            "awayTeam": "BRONCOS",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 180,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "Evento 2",
+                                    "url": "https://tvf90.com/online.php?stream=evento2",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
+                            "title": "NFL: RAMS VS SEAHAWKS",
+                            "league": "NFL",
+                            "code": "NFL",
+                            "time": "2026-12-25T19:15:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 9,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "RAMS",
+                            "awayTeam": "SEAHAWKS",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 180,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "ESPN 5",
+                                    "url": "https://tvf90.com/online.php?stream=espn5",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                },
+                                {
+                                    "name": "Fox Deportes",
+                                    "url": "https://tvf90.com/online.php?stream=foxdeportes",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        }
+                    ],
+                    "flagCode": "",
+                    "flagUrl": ""
+                }
+            ]
+        },
+        {
+            "id": "basketball",
+            "name": "Básquetbol",
+            "icon": "🏀",
+            "leagues": [
+                {
+                    "name": "NBA",
+                    "logo": "",
+                    "image": "",
+                    "background": "",
+                    "events": [
+                        {
+                            "title": "NBA: SPURS VS KNICKS",
+                            "league": "NBA",
+                            "code": "NBA",
+                            "time": "2026-12-25T11:00:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 3,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "SPURS",
+                            "awayTeam": "KNICKS",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 150,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "NBA League Pass 1",
+                                    "url": "https://tvf90.com/online.php?stream=nba1",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
+                            "title": "NBA: HEAT VS CELTICS",
+                            "league": "NBA",
+                            "code": "NBA",
+                            "time": "2026-12-25T13:30:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 5,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "HEAT",
+                            "awayTeam": "CELTICS",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 150,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "NBA League Pass 2",
+                                    "url": "https://tvf90.com/online.php?stream=nba2",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
+                            "title": "NBA: 76ERS VS LAKERS",
+                            "league": "NBA",
+                            "code": "NBA",
+                            "time": "2026-12-25T16:00:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 7,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "76ERS",
+                            "awayTeam": "LAKERS",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 150,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "NBA League Pass 3",
+                                    "url": "https://tvf90.com/online.php?stream=nba3",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
+                            "title": "NBA: THUNDER VS TIMBERWOLVES",
+                            "league": "NBA",
+                            "code": "NBA",
+                            "time": "2026-12-25T19:00:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 8,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "THUNDER",
+                            "awayTeam": "TIMBERWOLVES",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 150,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "NBA League Pass 4",
+                                    "url": "https://tvf90.com/online.php?stream=nba4",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
+                        },
+                        {
+                            "title": "NBA: NUGGETS VS WARRIORS",
+                            "league": "NBA",
+                            "code": "NBA",
+                            "time": "2026-12-25T21:30:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 10,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "NUGGETS",
+                            "awayTeam": "WARRIORS",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 150,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "NBA League Pass 5",
+                                    "url": "https://tvf90.com/online.php?stream=nba5",
+                                    "type": "iframe",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
                         }
                     ],
                     "flagCode": "",
@@ -105,5 +412,5 @@
             ]
         }
     ],
-    "updated": "2026-12-24 08:44:00"
+    "updated": "2026-12-24 19:08:00"
 }
