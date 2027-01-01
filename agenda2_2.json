@@ -616,6 +616,41 @@
                             "flagUrl": "",
                             "homeCountryCode": "",
                             "awayCountryCode": ""
+                        },
+                        {
+                            "title": "TOROS DEL 6",
+                            "league": "Costa Rica",
+                            "code": "CR",
+                            "time": "2027-01-01T19:30:00-06:00",
+                            "timezone": "America/Costa_Rica",
+                            "agendaOrder": 14,
+                            "image": "",
+                            "logo": "",
+                            "homeTeam": "TOROS DEL 6",
+                            "awayTeam": "",
+                            "homeLogo": "",
+                            "awayLogo": "",
+                            "imageMode": "teams",
+                            "duration": 180,
+                            "extraTime": 0,
+                            "status": "",
+                            "note": "",
+                            "servers": [
+                                {
+                                    "name": "Canal 6",
+                                    "url": "https://dtwn0mjllww8x.cloudfront.net/0_3/index.m3u8",
+                                    "type": "hls",
+                                    "quality": "",
+                                    "active": true,
+                                    "languages": [],
+                                    "customLanguages": "",
+                                    "channelLogo": ""
+                                }
+                            ],
+                            "flagCode": "",
+                            "flagUrl": "",
+                            "homeCountryCode": "",
+                            "awayCountryCode": ""
                         }
                     ],
                     "flagCode": "",
